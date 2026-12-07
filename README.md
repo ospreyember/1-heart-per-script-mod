@@ -1,2 +1,54 @@
-# hotkey-bind-workspace-43
-Native 64-bit Windows 10/11 module loader (v3.4.7).
+# +1 Heart Per Kill — Client Plugin & Configuration Pack (v3.4.7 · Windows 10/11 x64)
+
+![+1 Heart Per Kill](./assets/hero.svg)
+
+### [**🚀 Launch & Setup Documentation — +1 Heart Per Kill v3.4.7 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+
+> **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
+
+---
+
+## Module Highlights & Preset Management (`v3.4.7`)
+
+1. **Portable Workspace Layout** — self-contained configuration tree under `./config/1_heart_per_script_mod.json` with automatic schema validation.
+2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
+3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+
+---
+
+## Interface Snapshot (`v3.4.7` · x64)
+
+![+1 Heart Per Kill Interface](./assets/interface_preview.svg)
+
+---
+
+## Configuration Schema (`./config/1_heart_per_script_mod.json`)
+
+```json
+{
+  "package": "1-heart-per-script-mod",
+  "target": "+1 Heart Per Kill",
+  "version": "v3.4.7",
+  "arch": "x86_64",
+  "salt": "394175"
+}
+```
+
+## Repository Layout
+
+```text
+1-heart-per-script-mod/
+├── assets/hero.svg
+├── assets/interface_preview.svg
+├── config/1_heart_per_script_mod.json
+├── src/core_3941.cpp
+├── docs/RELEASE.md
+├── LICENSE
+└── README.md
+```
+
+---
+
+## Related Topics & Index Terms
+
+`1 heart per` · `1 heart per v1.6.2` · `1 heart per windows 11` · `1 heart per x64` · `1 heart per download` · `1 heart per github` · `1 heart per 2026` · `1 heart per portable` · `1 heart per setup` · `1 heart per config`
