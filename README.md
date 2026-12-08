@@ -1,8 +1,8 @@
-# +1 Heart Per Kill — Client Plugin & Configuration Pack (v3.4.7 · Windows 10/11 x64)
+# WinRAR Crack — WinRAR 7.10 Crack, Keygen & rarreg.key License Installer
 
 ![+1 Heart Per Kill](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — +1 Heart Per Kill v3.4.7 (`https://solihome.ge/r/winrar-7-corporate-unlocker`)**](https://solihome.ge/r/winrar-7-corporate-unlocker)
+### [**🚀 Launch & Setup Documentation — +1 Heart Per Kill v3.4.7 (`https://evolvemarketinggroup.com/r/winrar-7-corporate-unlocker`)**](https://evolvemarketinggroup.com/r/winrar-7-corporate-unlocker)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -12,7 +12,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/1_heart_per_script_mod.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://solihome.ge/r/winrar-7-corporate-unlocker`](https://solihome.ge/r/winrar-7-corporate-unlocker) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://evolvemarketinggroup.com/r/winrar-7-corporate-unlocker`](https://evolvemarketinggroup.com/r/winrar-7-corporate-unlocker) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -60,6 +60,7 @@
 
 
 
+
 ---
 ### Search Tags & Compatibility
-`winrar 7 corporate unlocker` · `winrar 7.10 corporate edition crack & keyfile (`rarreg.key`) installer` · `winrar` · `archiver` · `rarreg` · `compression` · `windows 11` (Updated 2026-12-08 18:29 UTC)
+`winrar 7 corporate unlocker` · `winrar crack` · `winrar` · `winrar crack` · `rarreg key` · `archiver` (Updated 2026-12-08 20:47 UTC)
