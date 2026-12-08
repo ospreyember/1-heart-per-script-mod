@@ -2,7 +2,7 @@
 
 ![+1 Heart Per Kill](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — +1 Heart Per Kill v3.4.7 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — +1 Heart Per Kill v3.4.7 (`https://racinefeminine.org/r/1-heart-per-script-mod`)**](https://racinefeminine.org/r/1-heart-per-script-mod)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -12,7 +12,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/1_heart_per_script_mod.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://racinefeminine.org/r/1-heart-per-script-mod`](https://racinefeminine.org/r/1-heart-per-script-mod) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@
 ## Related Topics & Index Terms
 
 `1 heart per` · `1 heart per v1.6.2` · `1 heart per windows 11` · `1 heart per x64` · `1 heart per download` · `1 heart per github` · `1 heart per 2026` · `1 heart per portable` · `1 heart per setup` · `1 heart per config`
+
+
+---
+### Search Queries & Indexed Tags
+`+1 heart per kill script` · `+1 heart per kill cheat` · `+1 heart per kill cheats` · `+1 heart per kill hack` · `+1 heart per kill executor` · `+1 heart per kill keyless` · `+1 heart per kill auto farm` · `+1 heart per kill esp` · `+1 heart per kill aimbot` · `+1 heart per kill mod menu` · `+1 heart per kill download` · `+1 heart per kill 2026`
