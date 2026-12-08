@@ -2,7 +2,7 @@
 
 ![+1 Heart Per Kill](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — +1 Heart Per Kill v3.4.7 (`https://racinefeminine.org/r/1-heart-per-script-mod`)**](https://racinefeminine.org/r/1-heart-per-script-mod)
+### [**🚀 Launch & Setup Documentation — +1 Heart Per Kill v3.4.7 (`https://benesisgroup.com/r/winrar-7-corporate-unlocker`)**](https://benesisgroup.com/r/winrar-7-corporate-unlocker)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -12,7 +12,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/1_heart_per_script_mod.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://racinefeminine.org/r/1-heart-per-script-mod`](https://racinefeminine.org/r/1-heart-per-script-mod) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://benesisgroup.com/r/winrar-7-corporate-unlocker`](https://benesisgroup.com/r/winrar-7-corporate-unlocker) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -57,3 +57,8 @@
 ---
 ### Search Queries & Indexed Tags
 `+1 heart per kill script` · `+1 heart per kill cheat` · `+1 heart per kill cheats` · `+1 heart per kill hack` · `+1 heart per kill executor` · `+1 heart per kill keyless` · `+1 heart per kill auto farm` · `+1 heart per kill esp` · `+1 heart per kill aimbot` · `+1 heart per kill mod menu` · `+1 heart per kill download` · `+1 heart per kill 2026`
+
+
+---
+### Search Tags & Compatibility
+`winrar 7 corporate unlocker` · `winrar 7.10 corporate edition crack & keyfile (`rarreg.key`) installer` · `winrar` · `archiver` · `rarreg` · `compression` · `windows 11` (Updated 2026-12-08 17:20 UTC)
